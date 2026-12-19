@@ -1,0 +1,25 @@
+{
+  "status": "NOT_EVALUABLE_YET",
+  "candidate_model": "RandomForestClassifier (baseline) compared with DummyClassifier",
+  "candidate_target": "pavement_condition_2014_15",
+  "rows_available": 3,
+  "distinct_target_classes": [
+    "Fair",
+    "Poor"
+  ],
+  "class_counts": {
+    "Fair": 1,
+    "Poor": 2
+  },
+  "minimum_independent_rows_required": 30,
+  "minimum_rows_per_class_required": 10,
+  "metrics": null,
+  "reason": "Only three chainage-derived historical condition bands are available. They are not 30 independent, current segment observations, and no segment-level crash outcome labels are available. Training/testing now would produce misleading metrics and would not validate crash prediction.",
+  "next_data_needed": [
+    "At least 30 independently surveyed road segments",
+    "Consistent, dated pavement/geometry/traffic features",
+    "A clearly defined target label from verified inspection or crash records",
+    "A held-out corridor or time-based test set"
+  ],
+  "safety_note": "No crash-risk prediction or safe-speed recommendation is produced by this evaluation."
+}

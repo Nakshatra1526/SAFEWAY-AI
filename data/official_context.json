@@ -1,0 +1,12 @@
+{
+  "publisher": "Ministry of Road Transport and Highways, Government of India",
+  "report": "Road Accidents in India 2023",
+  "year_of_observation": 2023,
+  "state": "Jharkhand",
+  "fatal_road_accidents_rural": 2856,
+  "fatal_road_accidents_urban": 943,
+  "fatal_road_accidents_total": 3799,
+  "geographic_resolution": "State-level only; not attributable to NH-33 or the pilot chainages",
+  "source_url": "https://morth.gov.in/backend/documents/uploaded/Road-Accident-in-India-2023-Publications.pdf",
+  "limitations": "These are fatal road-accident counts for all rural/urban roads in Jharkhand, not crash counts for the selected corridor."
+}
